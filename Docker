@@ -1,1 +1,31 @@
+What is Docker and how it works?
+A contanerization platform, which packages softwares and it's dependencies (into lightweight containers) so that they could be shipped easily and run anywhere.
 
+
+What are Containers?
+Containers are isolated environments, having it's own processes, network interfaces, mounts just like a Virtual Machine, but they all share common underlying Kernel. A running instance of an image.
+
+
+What is containerd?
+containerd is an open-source, industry-standard container runtime daemon that manages the complete lifecycle of containers on a host system.
+Originally created by Docker and donated to the Cloud Native Computing Foundation (CNCF), it runs on Linux and Windows and relies on low-level Open Container Initiative (OCI) runtimes such as runc to execute containers.
+
+What is an Image and a Registry?
+An Image is a packate or a template used to creare one or more containers.
+A Docker registry is a centralized storage and distribution system for Docker images, like how GitHub stores and shares source code and AWS ECR etc.
+
+
+Common Commands:
+  run         Create and run a new container from an image
+  exec        Execute a command in a running container
+  ps          List containers
+  build       Build an image from a Dockerfile
+  bake        Build from a file
+  pull        Download an image from a registry
+  push        Upload an image to a registry
+  images      List images
+  login       Authenticate to a registry
+  logout      Log out from a registry
+  search      Search Docker Hub for images
+  version     Show the Docker version information
+  info        Display system-wide information
