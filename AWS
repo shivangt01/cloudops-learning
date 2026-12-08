@@ -1,0 +1,78 @@
+## Networking (VPC)
+
+| Resource | Default Limit | Adjustable |
+|-----------|-------------|------------|
+| VPCs per Region | 5 | Yes |
+| Subnets per VPC | 200 | Yes |
+| IPv4 CIDR Blocks per VPC | 5 (up to 50) | Yes |
+| IPv6 CIDR Blocks per VPC | 5 (up to 50) | Yes |
+| Internet Gateways per Region | 5 | Yes |
+| NAT Gateways per Availability Zone | 5 | Yes |
+| Elastic IPs per Region | 5 | Yes |
+| Elastic IPs per Public NAT Gateway | 2 (up to 8) | Yes |
+| VPC Peering Connections per VPC | 50 | Yes |
+| Interface VPC Endpoints per VPC | 50 | Yes |
+
+## Security
+
+| Resource | Default Limit |
+|-----------|---------------|
+| Security Group Rules | 60 Inbound + 60 Outbound |
+| Security Groups per ENI | 5 |
+
+## Amazon S3
+
+| Resource | Default Limit |
+|-----------|---------------|
+| Buckets per Account | 10,000 |
+| Maximum Object Size | 5 TB |
+| Single PUT Upload | 5 GB |
+| Multipart Upload Parts | 10,000 |
+| Objects per Bucket | Virtually Unlimited |
+
+## Load Balancers
+
+| Resource | Default Limit |
+|-----------|---------------|
+| Application Load Balancers per Region | 50 |
+| Network Load Balancers per Region | 50 |
+| Target Groups per Region | 3,000 |
+
+## Route 53
+
+| Resource | Default Limit |
+|-----------|---------------|
+| Hosted Zones per Account | 500 |
+| Records per Hosted Zone | 10,000 |
+
+## Lambda
+
+| Resource | Default Limit |
+|-----------|---------------|
+| Function Timeout | 15 Minutes |
+
+## EC2 & Storage
+
+| Resource | Default Limit |
+|-----------|---------------|
+| EBS Volume Size | 64 TiB |
+| Elastic IPs per Region | 5 |
+
+## Availability Zones
+
+| Resource | Default Limit |
+|-----------|---------------|
+| Availability Zones per Region | Typically 3+ (varies by Region) |
+
+## Top 10 Limits Every CloudOps Engineer Should Know
+
+1. VPCs per Region = 5
+2. Subnets per VPC = 200
+3. NAT Gateways per AZ = 5
+4. Internet Gateways per Region = 5
+5. Elastic IPs per Region = 5
+6. Security Group Rules = 60 Inbound + 60 Outbound
+7. VPC Peering per VPC = 50
+8. S3 Object Size = 5 TB
+9. S3 Buckets per Account = 10,000
+10. Lambda Timeout = 15 Minutes
