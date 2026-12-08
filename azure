@@ -1,0 +1,125 @@
+## Resource Groups & Subscriptions
+
+| Resource | Default Limit |
+|-----------|---------------|
+| Resource Groups per Subscription | 980 |
+| Resources per Resource Group | 800 (deployment limit) |
+| Subscriptions per Management Group | 10,000 |
+
+---
+
+## Virtual Networks (VNet)
+
+| Resource | Default Limit |
+|-----------|---------------|
+| VNets per Subscription per Region | 1,000 |
+| Address Spaces per VNet | 1,000 |
+| Subnets per VNet | 3,000 |
+| DNS Servers per VNet | 20 |
+| VNet Peerings per VNet | 500 |
+
+---
+
+## Virtual Machines
+
+| Resource | Default Limit |
+|-----------|---------------|
+| Virtual Machines per Availability Set | 200 |
+| Availability Sets per Region | 2,500 |
+| Managed Disks per VM | Depends on VM Size |
+| Data Disks per VM | Up to 64 (depending on VM family) |
+| VM Scale Set Instances | 1,000 |
+| VM Scale Set Instances with Placement Groups Disabled | 10,000 |
+
+---
+
+## Storage Account
+
+| Resource | Default Limit |
+|-----------|---------------|
+| Storage Accounts per Region per Subscription | 250 |
+| Maximum Storage Account Capacity | 5 PiB |
+| Blob Container Size | Virtually Unlimited |
+| Blob Size | Up to 190+ TiB (Block Blob) |
+| Containers per Storage Account | Unlimited |
+
+---
+
+## Load Balancer
+
+| Resource | Default Limit |
+|-----------|---------------|
+| Backend Pool Members | 5,000 |
+| Load Balancing Rules | 1,500 |
+| Availability Zones Supported | 3 |
+
+---
+
+## Azure Application Gateway
+
+| Resource | Default Limit |
+|-----------|---------------|
+| Backend Pools | 100 |
+| HTTP Listeners | 200 |
+| Routing Rules | 400 |
+| Instances (Autoscaling) | Up to 125 |
+
+---
+
+## Network Security Groups (NSG)
+
+| Resource | Default Limit |
+|-----------|---------------|
+| NSGs per Subscription | 5,000 |
+| Security Rules per NSG | 1,000 |
+| NSGs per NIC | 5 |
+
+---
+
+## Route Tables
+
+| Resource | Default Limit |
+|-----------|---------------|
+| Route Tables per Subscription | 200 |
+| Routes per Route Table | 400 |
+| User Defined Routes (UDR) with Azure Virtual Network Manager | Up to 1,000 |
+
+---
+
+## Azure Load Balancer & Public IP
+
+| Resource | Default Limit |
+|-----------|---------------|
+| Public IP Addresses per Subscription | Regional Quota |
+| Standard Load Balancers per Region | 1,000 |
+| Public IP Prefix Size | /28 to /24 |
+
+---
+
+## Azure Kubernetes Service (AKS)
+
+| Resource | Default Limit |
+|-----------|---------------|
+| Nodes per Cluster | 5,000 |
+| Node Pools per Cluster | 100 |
+| Pods per Node | 250 |
+
+---
+
+## Azure SQL Database
+
+| Resource | Default Limit |
+|-----------|---------------|
+| Databases per Server | 5,000 |
+| Geo-replicas | 4 |
+| Failover Groups per Server | 100 |
+
+---
+
+## Azure Key Vault
+
+| Resource | Default Limit |
+|-----------|---------------|
+| Vaults per Subscription | 1,000 |
+| Secrets per Vault | Unlimited |
+| Certificates per Vault
